@@ -10,7 +10,7 @@ authors = ["Parity Technologies <admin@parity.io>"]
 # Only work_notify, consider a separate crate
 ethash = { path = "../ethash", optional = true }
 fetch = { path = "../util/fetch", optional = true }
-hyper = { version = "0.12", optional = true }
+hyper = { version = "1.13", optional = true }
 url = { version = "2", optional = true }
 
 # Miner

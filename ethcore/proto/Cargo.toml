@@ -18,7 +18,7 @@ all-features = true
 
 [dependencies]
 prost = { version = "0.6" }
-prost-types = { version = "0.6" }
+prost-types = { version = "0.14" }
 bytes = "0.5"
 anomaly = "0.2"
 thiserror = "1.0"
